@@ -4,7 +4,7 @@ Welcome to the HelloWorld wiki!
 
 This is a repository for me to explore and sandbox with different programming languages.
 
-So far, there are a [Basic language version](HelloWorldinBasic.html), a Java version, and a Pascal version.
+So far, there are a [Basic language version](HelloWorld in Basic), a Java version, and a Pascal version.
 
 I'm starting with languages I'm already familiar with and go from there. Languages I may do, or at least attempt lol, are COBOL, JavaScript, and Python.
 
