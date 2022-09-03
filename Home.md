@@ -1,6 +1,6 @@
 Welcome to the HelloWorld wiki!
 
-#HelloWorld
+# HelloWorld
 
 This is a repository for me to explore and sandbox with different programming languages.
 
