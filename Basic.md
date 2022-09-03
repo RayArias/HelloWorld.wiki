@@ -1,4 +1,4 @@
-# HelloWorld for FreeBasic 1.06.1, version 1.0-gamma(pre-rc)
+# HelloWorld for FreeBasic 1.06.0, version 1.0-gamma(pre-rc)
 
 (Semantic version 1.0.0-pre-rc)
 
